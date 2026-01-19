@@ -1,0 +1,8 @@
+{
+  "name": "OG Smart",
+  "description": "A maior variedade de iPhones, Redmi, Poco, Samsung e Perfumes Importados com garantia garantida.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
